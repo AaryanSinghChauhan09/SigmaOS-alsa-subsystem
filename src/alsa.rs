@@ -118,7 +118,6 @@ pub fn parse_pcm(text: &str) -> Vec<PcmDevice> {
             ] {
                 if let Some(rest) = f.strip_prefix(prefix) {
                     let sub = rest
-                        .trim()
                         .split_whitespace()
                         .next()
                         .and_then(|n| n.parse::<u8>().ok())
