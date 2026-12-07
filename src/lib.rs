@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-alsa-subsystem: alsa subsystem component model.
 //!
-//! Real implementation: subsystems, events, validation, deterministic storage.
-//! Replaces the placeholder stub.
+//! ALSA sound subsystem: card/PCM enumeration and mixer control
+//! via aplay/arecord/amixer (see alsa.rs).
 
 pub mod alsa;
 
