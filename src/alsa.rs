@@ -249,13 +249,10 @@ mod tests {
     #[test]
     fn test_list_cards_procfs() {
         // Works on any ALSA host; on machines without sound it errors.
-        match list_cards() {
-            Ok(cards) => {
-                for c in &cards {
-                    assert!(!c.name.is_empty() || !c.id.is_empty());
-                }
+        if let Ok(cards) = list_cards() {
+            for c in &cards {
+                assert!(!c.name.is_empty() || !c.id.is_empty());
             }
-            Err(_) => {} // no ALSA — acceptable
-        }
+        } // no ALSA — acceptable
     }
 }
