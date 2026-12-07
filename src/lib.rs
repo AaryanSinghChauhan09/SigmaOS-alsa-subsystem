@@ -4,6 +4,8 @@
 //! Real implementation: subsystems, events, validation, deterministic storage.
 //! Replaces the placeholder stub.
 
+pub mod alsa;
+
 use std::collections::BTreeMap;
 use std::fmt;
 
