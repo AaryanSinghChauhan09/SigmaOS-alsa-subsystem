@@ -3,7 +3,7 @@ name = "SigmaOS-alsa-subsystem"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS alsa-subsystem component"
+description = "SigmaOS alsa-subsystem component - backend dispatch"
 
 [lib]
 name = "alsa_subsystem"

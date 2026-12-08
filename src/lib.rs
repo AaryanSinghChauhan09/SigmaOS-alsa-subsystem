@@ -1,19 +1,28 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
-//! SigmaOS-alsa-subsystem: alsa subsystem component model.
-//!
-//! ALSA sound subsystem: card/PCM enumeration and mixer control
-//! via aplay/arecord/amixer (see alsa.rs).
+//! alsa-subsystem — backend-dispatch library.
+#![forbid(unsafe_code)]
+use std::ffi::OsString;
+use std::path::PathBuf;
+use std::process::{Command, ExitStatus};
 
-pub mod alsa;
+/// Locate a backend binary on PATH or in sbin dirs.
+pub fn find_backend(name: &str) -> Option<String> {
+    let mut cands = vec![name.to_string()];
+    for d in [
+        "/usr/sbin",
+        "/sbin",
+        "/usr/bin",
+        "/usr/local/sbin",
+        "/usr/local/bin",
+    ] {
+        cands.push(format!("{d}/{name}"));
+    }
+    cands.into_iter().find(|c| PathBuf::from(c).exists())
+}
 
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn modules_exported() {
-        let cards = alsa::parse_cards(" 0 [PCH            ]: HDA-Intel - HDA Intel PCH\n");
-        assert_eq!(cards.len(), 1);
-        assert_eq!(cards[0].0, 0);
+/// Run backend with args.
+pub fn run_backend(name: &str, args: &[OsString]) -> std::io::Result<Option<ExitStatus>> {
+    match find_backend(name) {
+        Some(b) => Ok(Some(Command::new(b).args(args).status()?)),
+        None => Ok(None),
     }
 }
