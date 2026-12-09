@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-alsa-subsystem
 - **Description:** ALSA sound subsystem: PCM and control devices
-- **Implementation:** Rust crate — 3 source file(s), ~345 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~347 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** lib: declare orphaned alsa module (kernel-interface access (/proc/asound + amixer/aplay backends)) (2026-12-09)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
