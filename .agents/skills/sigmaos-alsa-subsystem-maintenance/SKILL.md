@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alsa-subsystem-maintenance
-description: Maintain SigmaOS-alsa-subsystem (system): ALSA sound subsystem: PCM and control devices
+description: "Maintain SigmaOS-alsa-subsystem (system): ALSA sound subsystem: PCM and control devices"
 ---
 
 # SigmaOS-alsa-subsystem Maintenance & Parity Skill
