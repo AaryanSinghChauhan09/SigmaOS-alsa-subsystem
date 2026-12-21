@@ -6,7 +6,7 @@ ALSA sound subsystem: PCM and control devices
 
 SigmaOS-alsa-subsystem is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-alsa-subsystem`
 
 **Depends on:** (none)
 
