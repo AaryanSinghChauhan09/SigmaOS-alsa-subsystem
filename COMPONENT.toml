@@ -7,7 +7,7 @@ description = "ALSA sound subsystem: PCM and control devices"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-alsa-subsystem"]
 depends_on = []
 
 [maturity]
