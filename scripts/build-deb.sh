@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: ALSA sound subsystem: PCM and control devices
- ALSA sound subsystem: PCM and control devices
+ SigmaOS component: ALSA sound subsystem: PCM and control devices
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
