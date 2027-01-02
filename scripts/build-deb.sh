@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-alsa-subsystem"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_alsa_subsystem" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-alsa-subsystem" \
         "${STAGE}/usr/bin/sigmaos-alsa-subsystem"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-alsa-subsystem/copyright"
