@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [alsa-subsystem_Wiki](alsa-subsystem_Wiki.md) — SigmaOS-alsa-subsystem Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-alsa-subsystem — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-alsa-subsystem — Regression Matrix
 - [SIGMAOS-ALSA-SUBSYSTEM_Wiki](SIGMAOS-ALSA-SUBSYSTEM_Wiki.md) — SigmaOS-SigmaOS-alsa-subsystem Component Wiki
 
